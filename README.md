@@ -30,9 +30,13 @@ An aspiring AI engineer, eager to learn, experiment, and build useful things. Ex
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hiArpit/hiArpit/main/matrix-contributions.gif" alt="Animated Matrix code rain around a contribution calendar" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-light.svg">
+  <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
+</picture>
 
-<sub>Animated Matrix-style contribution visual. Your live contribution counts remain on GitHub's profile calendar.</sub>
+<sub>Generated from your GitHub contribution calendar twice daily. GitHub may take up to 24 hours to show new contributions.</sub>
 
 </div>
 
