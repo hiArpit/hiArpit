@@ -46,7 +46,7 @@ I’m a computer science student building hands-on projects in AI agents, retrie
 
 <div align="center">
 
-<code>“Wake up, Neo…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
+<code>“Wake up, Arpit…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
 
 <br><br>
 
