@@ -16,7 +16,7 @@
 
 ### <code>> whoami</code>
 
-An aspiring AI engineer, eager to learn, experiment, and build useful things. Exploring AI agents, retrieval-augmented generation, and the ideas hidden in the code.
+I’m a computer science student building hands-on projects in AI agents, retrieval-augmented generation, and learning tools. I enjoy exploring new technologies and turning ideas into useful software.
 
 ### <code>> featured_projects</code>
 
@@ -46,7 +46,7 @@ An aspiring AI engineer, eager to learn, experiment, and build useful things. Ex
 
 <div align="center">
 
-<code>“Wake up, Arpit…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
+<code>“Wake up, Neo…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
 
 <br><br>
 
