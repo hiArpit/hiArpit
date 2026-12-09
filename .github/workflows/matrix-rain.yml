@@ -33,6 +33,9 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           user_name: ${{ github.repository_owner }}
 
+      - name: Add digital code rain behind contribution cells
+        run: python3 scripts/add_matrix_background.py dist
+
       - name: Upload generated SVGs
         uses: actions/upload-artifact@v4
         with:
