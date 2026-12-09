@@ -2,7 +2,7 @@
 <div align="center">
 
 # <code>Arpit Negi</code>
-### **CSE Student | Building AI & RAG Projects**
+### **CSE Student | Learning AI Engineering Workflows**
 <code>learning_mode = ON</code> &nbsp; <code>curiosity = ∞</code>
 
 [![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=000000)](https://www.python.org/)
@@ -16,15 +16,15 @@
 
 ### <code>> whoami</code>
 
-I’m a computer science student building hands-on projects in AI agents, retrieval-augmented generation, and learning tools. I enjoy exploring new technologies and turning ideas into useful software.
+I’m a computer science student learning AI engineering workflows by building and shipping hands-on projects in AI agents, retrieval-augmented generation, and learning tools.
 
 ### <code>> featured_projects</code>
 
 | Project | What I built |
 |:--|:--|
-| **[KinderLens](https://github.com/hiArpit/Kinderlens)** | A learning app for children: explore a camera capture or curated wonder through source-grounded explanations, discovery maps, quizzes, and stories. Built with React, Node/Express, Python/FastAPI, and MongoDB. |
-| **[RAGquest](https://github.com/hiArpit/RAGquest)** | An evidence-first RAG agent for company data. It answers across databases and documents with citations, then verifies claims and calculations. Built with Python, FastAPI, DuckDB, and local embeddings. |
-| **[SutraVesh](https://github.com/hiArpit/SutraVesh)** | A child-safe discovery agent that connects everyday objects into learning quests using grounded explanations and an interactive map. Built with React, Python/FastAPI, and MongoDB. |
+| **[KinderLens](https://github.com/hiArpit/Kinderlens)** · [Live demo](https://kinderlens-frontend.onrender.com/) | A learning app for children: explore a camera capture or curated wonder through source-grounded explanations, discovery maps, quizzes, and stories. Built independently with React, Node/Express, Python/FastAPI, and MongoDB. |
+| **[RAGquest](https://github.com/hiArpit/RAGquest)** | An evidence-first RAG agent for company data. It answers across databases and documents with citations, then verifies claims and calculations. Built independently with Python, FastAPI, DuckDB, and local embeddings. |
+| **[SutraVesh](https://github.com/hiArpit/SutraVesh)** | A child-safe discovery agent that connects everyday objects into learning quests using grounded explanations and an interactive map. Built independently with React, Python/FastAPI, and MongoDB. |
 
 ### <code>> my_contributions</code>
 
@@ -40,11 +40,13 @@ I’m a computer science student building hands-on projects in AI agents, retrie
 
 ### <code>> current_focus</code>
 
-```text
-AI agents · retrieval-augmented generation · grounded answers · learning tools
-```
+Learning AI engineering workflows: building, testing, and improving AI-powered applications.
 
 <div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00ff41?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/arpit-negi-nod/)
+
+<br>
 
 <code>“Wake up, Arpit…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
 
