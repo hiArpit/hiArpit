@@ -273,7 +273,7 @@
     <rect class="cell lock-1" x="98" y="18" style="animation-duration: 5.44s; animation-delay: 2.24s;" />
     <rect class="cell lock-1" x="98" y="34" style="animation-duration: 5.44s; animation-delay: 2.58s;" />
     <rect class="cell lock-1" x="98" y="50" style="animation-duration: 5.44s; animation-delay: 2.93s;" />
-    <rect class="cell lock-2" x="98" y="66" style="animation-duration: 5.44s; animation-delay: 3.28s;" />
+    <rect class="cell lock-1" x="98" y="66" style="animation-duration: 5.44s; animation-delay: 3.28s;" />
     <rect class="cell lock-1" x="98" y="82" style="animation-duration: 5.44s; animation-delay: 3.63s;" />
     <rect class="cell rain-loop" x="98" y="98" style="animation-duration: 5.44s; animation-delay: 3.98s;" />
     <rect class="cell rain-loop" x="114" y="2" style="animation-duration: 4.62s; animation-delay: 2.59s;" />
@@ -550,7 +550,7 @@
     <rect class="cell lock-4" x="722" y="82" style="animation-duration: 5.27s; animation-delay: 5.88s;" />
     <rect class="cell lock-1" x="722" y="98" style="animation-duration: 5.27s; animation-delay: 6.22s;" />
     <rect class="cell rain-loop" x="738" y="2" style="animation-duration: 5.17s; animation-delay: 0.85s;" />
-    <rect class="cell lock-2" x="738" y="18" style="animation-duration: 5.17s; animation-delay: 1.19s;" />
+    <rect class="cell lock-1" x="738" y="18" style="animation-duration: 5.17s; animation-delay: 1.19s;" />
     <rect class="cell lock-1" x="738" y="34" style="animation-duration: 5.17s; animation-delay: 1.52s;" />
     <rect class="cell rain-loop" x="738" y="50" style="animation-duration: 5.17s; animation-delay: 1.85s;" />
     <rect class="cell rain-loop" x="738" y="66" style="animation-duration: 5.17s; animation-delay: 2.18s;" />
