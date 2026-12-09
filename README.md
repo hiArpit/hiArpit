@@ -1,7 +1,7 @@
 <!-- Matrix code rain profile -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/hiArpit/hiArpit/main/matrix-rain.svg" alt="Green Matrix code rain with figures inside a digital tunnel" width="100%">
+<img src="https://raw.githubusercontent.com/hiArpit/hiArpit/main/matrix-rain.svg?v=2" alt="Green Matrix code rain with figures inside a digital tunnel" width="100%">
 
 <br>
 
