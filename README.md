@@ -1,7 +1,7 @@
 <!-- Matrix code rain profile -->
 <div align="center">
 
-# <code>hiArpit</code>
+# <code>Arpit Negi</code>
 ### **ASPIRING AI ENGINEER**
 <code>learning_mode = ON</code> &nbsp; <code>curiosity = ∞</code>
 
@@ -44,7 +44,7 @@ An aspiring AI engineer, eager to learn, experiment, and build useful things. Ex
 
 <div align="center">
 
-<code>There is no spoon. Keep following the code.</code>
+<code>“Wake up, Neo…” → “The Matrix has you.” → “Follow the white rabbit.”</code>
 
 <br><br>
 
