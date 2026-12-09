@@ -36,8 +36,6 @@ An aspiring AI engineer, eager to learn, experiment, and build useful things. Ex
   <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
 </picture>
 
-<sub>Generated from your GitHub contribution calendar twice daily. GitHub may take up to 24 hours to show new contributions.</sub>
-
 </div>
 
 ### <code>> current_process</code>
