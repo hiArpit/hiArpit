@@ -11,25 +11,25 @@ glyphs = "アイウエオカキクケコサシスセソタチツテトナニヌ�
 style_addition = """
     @keyframes matrixDigitalRainEdge {
       0% { transform: translateY(-7px); opacity: 0; }
-      22% { opacity: 0.72; }
-      82% { opacity: 0.44; }
+      22% { opacity: 0.84; }
+      82% { opacity: 0.62; }
       100% { transform: translateY(8px); opacity: 0; }
     }
     @keyframes matrixDigitalRainSoft {
       0% { transform: translateY(-7px); opacity: 0; }
-      22% { opacity: 0.34; }
-      82% { opacity: 0.20; }
+      22% { opacity: 0.58; }
+      82% { opacity: 0.38; }
       100% { transform: translateY(8px); opacity: 0; }
     }
     @keyframes matrixDigitalRainHead {
       0% { transform: translateY(-7px); opacity: 0; }
-      22% { opacity: 0.96; }
-      82% { opacity: 0.72; }
+      22% { opacity: 1.0; }
+      82% { opacity: 0.84; }
       100% { transform: translateY(8px); opacity: 0; }
     }
     .matrix-code-rain text {
       font-family: monospace;
-      font-size: 9px;
+      font-size: 10px;
     }
     .matrix-code-rain text.rain-edge {
       fill: #00e944;
@@ -45,8 +45,8 @@ style_addition = """
       font-weight: bold;
       animation-name: matrixDigitalRainHead;
     }
-    rect.cell.rain-loop { fill-opacity: 0.34; }
-    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.96; }
+    rect.cell.rain-loop { fill-opacity: 0.58; }
+    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 1.0; }
 """
 
 files = sorted(dist.glob("matrix-rain*.svg"))
@@ -73,7 +73,7 @@ for path in files:
     x = min_x + 190
     while x < min_x + width - 190:
         center.append(x)
-        x += 68
+        x += 26
     column_positions = [(x, "rain-edge") for x in left_edge + right_edge]
     column_positions += [(x, "rain-soft") for x in center]
 
