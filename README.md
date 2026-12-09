@@ -31,9 +31,9 @@ An aspiring AI engineer, eager to learn, experiment, and build useful things. Ex
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-light.svg">
-  <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-light.svg?v=rain2">
+  <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain2" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
 </picture>
 
 </div>
