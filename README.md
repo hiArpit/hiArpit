@@ -6,9 +6,9 @@
 <code>learning_mode = ON</code> &nbsp; <code>curiosity = ∞</code>
 
 [![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=000000)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-00ff41?style=for-the-badge&logo=javascript&logoColor=000000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-00ff41?style=for-the-badge&logo=typescript&logoColor=000000)](https://www.typescriptlang.org/)
-[![Flask](https://img.shields.io/badge/Flask-00ff41?style=for-the-badge&logo=flask&logoColor=000000)](https://flask.palletsprojects.com/)
+[![React](https://img.shields.io/badge/React-00ff41?style=for-the-badge&logo=react&logoColor=000000)](https://react.dev/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-00ff41?style=for-the-badge&logo=fastapi&logoColor=000000)](https://fastapi.tiangolo.com/)
+[![Node.js](https://img.shields.io/badge/Node.js-00ff41?style=for-the-badge&logo=nodedotjs&logoColor=000000)](https://nodejs.org/)
 
 </div>
 
@@ -20,11 +20,11 @@ I’m a computer science student building hands-on projects in AI agents, retrie
 
 ### <code>> featured_projects</code>
 
-| Project | Signal |
+| Project | What I built |
 |:--|:--|
-| **[KinderLens](https://github.com/hiArpit/Kinderlens)** | AI-powered discovery that helps children learn about the world around them. |
-| **[RAGquest](https://github.com/hiArpit/RAGquest)** | Evidence-checked question answering with answers grounded in their sources. |
-| **[SutraVesh](https://github.com/hiArpit/SutraVesh)** | An agentic discovery engine turning observations into connected learning quests. |
+| **[KinderLens](https://github.com/hiArpit/Kinderlens)** | A learning app for children: explore a camera capture or curated wonder through source-grounded explanations, discovery maps, quizzes, and stories. Built with React, Node/Express, Python/FastAPI, and MongoDB. |
+| **[RAGquest](https://github.com/hiArpit/RAGquest)** | An evidence-first RAG agent for company data. It answers across databases and documents with citations, then verifies claims and calculations. Built with Python, FastAPI, DuckDB, and local embeddings. |
+| **[SutraVesh](https://github.com/hiArpit/SutraVesh)** | A child-safe discovery agent that connects everyday objects into learning quests using grounded explanations and an interactive map. Built with React, Python/FastAPI, and MongoDB. |
 
 ### <code>> my_contributions</code>
 
@@ -38,10 +38,10 @@ I’m a computer science student building hands-on projects in AI agents, retrie
 
 </div>
 
-### <code>> current_process</code>
+### <code>> current_focus</code>
 
 ```text
-[ curious ] ---> [ learn ] ---> [ build ] ---> [ repeat ]
+AI agents · retrieval-augmented generation · grounded answers · learning tools
 ```
 
 <div align="center">
