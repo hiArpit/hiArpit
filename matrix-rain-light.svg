@@ -448,7 +448,7 @@
     <rect class="cell rain-loop" x="818" y="2" style="animation-duration: 5.71s; animation-delay: 1.79s;" />
     <rect class="cell rain-loop" x="818" y="18" style="animation-duration: 5.71s; animation-delay: 2.16s;" />
     <rect class="cell rain-loop" x="818" y="34" style="animation-duration: 5.71s; animation-delay: 2.53s;" />
-    <rect class="cell lock-4" x="818" y="50" style="animation-duration: 5.71s; animation-delay: 2.89s;" />
+    <rect class="cell lock-3" x="818" y="50" style="animation-duration: 5.71s; animation-delay: 2.89s;" />
     <rect class="cell lock-4" x="818" y="66" style="animation-duration: 5.71s; animation-delay: 3.26s;" />
     <rect class="cell rain-loop" x="818" y="82" style="animation-duration: 5.71s; animation-delay: 3.63s;" />
     <rect class="cell rain-loop" x="818" y="98" style="animation-duration: 5.71s; animation-delay: 3.99s;" />
