@@ -1,54 +1,47 @@
-<!-- Matrix-inspired GitHub profile README -->
+<!-- Matrix code rain profile -->
 <div align="center">
+
+<img src="matrix-rain.svg" alt="Green Matrix code rain with figures inside a digital tunnel" width="100%">
+
+<br>
 
 # <code>hiArpit</code>
+### **ASPIRING AI ENGINEER**
+<code>learning_mode = ON</code> &nbsp; <code>curiosity = ∞</code>
 
-### `Aspiring AI Engineer` · `Curious mind` · `Always learning`
-
-```text
-Wake up, Arpit...
-The code is out there. Follow the evidence.
-```
-
-![Matrix green line](https://img.shields.io/badge/━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━-00FF41?style=flat&labelColor=000000)
+[![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=000000)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-00ff41?style=for-the-badge&logo=javascript&logoColor=000000)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-00ff41?style=for-the-badge&logo=typescript&logoColor=000000)](https://www.typescriptlang.org/)
+[![Flask](https://img.shields.io/badge/Flask-00ff41?style=for-the-badge&logo=flask&logoColor=000000)](https://flask.palletsprojects.com/)
 
 </div>
 
-## `whoami`
+---
 
-I’m an aspiring AI engineer who enjoys exploring new ideas and building useful things with AI. I’m especially interested in intelligent agents, retrieval-augmented generation, and learning through hands-on projects.
+### <code>> whoami</code>
 
-> “There is no spoon.” — a reminder to stay curious and question what’s possible.
+An aspiring AI engineer, eager to learn, experiment, and build useful things. Exploring AI agents, retrieval-augmented generation, and the ideas hidden in the code.
 
-## `featured_projects`
+### <code>> featured_projects</code>
 
-| Project | What it does |
-| --- | --- |
-| [KinderLens](https://github.com/hiArpit/Kinderlens) | An AI-powered discovery experience that helps children learn about the world around them. |
-| [RAGquest](https://github.com/hiArpit/RAGquest) | An evidence-checked question-answering agent that connects answers to their supporting sources. |
-| [SutraVesh](https://github.com/hiArpit/SutraVesh) | An agentic discovery engine that turns everyday observations into connected learning quests. |
+| Project | Signal |
+|:--|:--|
+| **[KinderLens](https://github.com/hiArpit/Kinderlens)** | AI-powered discovery that helps children learn about the world around them. |
+| **[RAGquest](https://github.com/hiArpit/RAGquest)** | Evidence-checked question answering with answers grounded in their sources. |
+| **[SutraVesh](https://github.com/hiArpit/SutraVesh)** | An agentic discovery engine turning observations into connected learning quests. |
 
-## `tech_stack`
-
-**Languages:** Python · JavaScript · TypeScript  
-**Frameworks & tools:** Flask · React · Node.js
-
-*Stack identified from the project source files; Flask was also provided by Arpit.*
-
-## `current_mission`
+### <code>> current_process</code>
 
 ```text
-while (curious) {
-    learn something new;
-    build something meaningful;
-}
+[ curious ] ---> [ learn ] ---> [ build ] ---> [ repeat ]
 ```
 
 <div align="center">
 
-### `Follow the white rabbit. Keep building.`
+<code>There is no spoon. Keep following the code.</code>
 
-![Profile views](https://komarev.com/ghpvc/?username=hiArpit&style=flat-square&color=00ff41&label=VISITORS)
+<br><br>
+
+![Profile views](https://komarev.com/ghpvc/?username=hiArpit&style=for-the-badge&color=00ff41&label=VISITORS)
 
 </div>
-
