@@ -2,7 +2,7 @@
 <div align="center">
 
 # <code>Arpit Negi</code>
-### **CSE Student**
+### **CSE Student | Building AI & RAG Projects**
 <code>learning_mode = ON</code> &nbsp; <code>curiosity = ∞</code>
 
 [![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=000000)](https://www.python.org/)
