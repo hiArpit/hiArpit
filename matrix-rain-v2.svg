@@ -102,316 +102,161 @@
   
   
     @keyframes matrixDigitalRain {
-      0% { transform: translateY(-10px); opacity: 0; }
-      18% { opacity: 0.62; }
-      82% { opacity: 0.42; }
-      100% { transform: translateY(12px); opacity: 0; }
+      0% { transform: translateY(-8px); opacity: 0; }
+      22% { opacity: 0.40; }
+      82% { opacity: 0.28; }
+      100% { transform: translateY(9px); opacity: 0; }
     }
     .matrix-code-rain text {
       font-family: monospace;
-      font-size: 11px;
-      fill: #16ff4d;
-      opacity: 0.82;
-      animation: matrixDigitalRain 2.4s linear infinite;
+      font-size: 9px;
+      fill: #00b83d;
+      opacity: 0.36;
+      animation: matrixDigitalRain 3s linear infinite;
     }
     .matrix-code-rain text.rain-head {
-      fill: #c1ffce;
-      opacity: 0.96;
+      fill: #9dffb0;
+      opacity: 0.58;
       font-weight: bold;
     }
-    rect.cell.rain-loop { fill-opacity: 0.30; }
-    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.92; }
+    rect.cell.rain-loop { fill-opacity: 0.46; }
+    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.96; }
 
   </style>
   <rect x="-8" y="-8" width="888" height="148" fill="var(--bg)" rx="6" />
   
-  <g class="matrix-code-rain" aria-hidden="true" pointer-events="none"><text class="rain-head" x="0.0" y="8.0" style="animation-duration:1.8s;animation-delay:-0.0s">H</text>
-    <text class="rain-char" x="0.0" y="30.0" style="animation-duration:2.1s;animation-delay:-1.1s">Y</text>
-    <text class="rain-char" x="0.0" y="52.0" style="animation-duration:2.4s;animation-delay:-2.2s">タ</text>
-    <text class="rain-char" x="0.0" y="74.0" style="animation-duration:2.7s;animation-delay:-0.2s">7</text>
-    <text class="rain-char" x="0.0" y="96.0" style="animation-duration:3.0s;animation-delay:-1.3s">O</text>
-    <text class="rain-char" x="0.0" y="118.0" style="animation-duration:2.0s;animation-delay:-2.4s">カ</text>
-    <text class="rain-char" x="0.0" y="140.0" style="animation-duration:2.3s;animation-delay:-0.4s">ヌ</text>
-    <text class="rain-char" x="22.0" y="8.0" style="animation-duration:2.5s;animation-delay:-1.9s">ス</text>
-    <text class="rain-char" x="22.0" y="30.0" style="animation-duration:2.8s;animation-delay:-3.0s">4</text>
-    <text class="rain-char" x="22.0" y="52.0" style="animation-duration:1.8s;animation-delay:-1.0s">L</text>
-    <text class="rain-char" x="22.0" y="74.0" style="animation-duration:2.1s;animation-delay:-2.1s">ウ</text>
-    <text class="rain-char" x="22.0" y="96.0" style="animation-duration:2.4s;animation-delay:-0.1s">ト</text>
-    <text class="rain-char" x="22.0" y="118.0" style="animation-duration:2.7s;animation-delay:-1.2s">B</text>
-    <text class="rain-head" x="22.0" y="140.0" style="animation-duration:3.0s;animation-delay:-2.3s">S</text>
-    <text class="rain-char" x="44.0" y="8.0" style="animation-duration:1.9s;animation-delay:-0.7s">I</text>
-    <text class="rain-char" x="44.0" y="30.0" style="animation-duration:2.2s;animation-delay:-1.8s">Z</text>
-    <text class="rain-char" x="44.0" y="52.0" style="animation-duration:2.5s;animation-delay:-2.9s">チ</text>
-    <text class="rain-char" x="44.0" y="74.0" style="animation-duration:2.8s;animation-delay:-0.9s">8</text>
-    <text class="rain-char" x="44.0" y="96.0" style="animation-duration:1.8s;animation-delay:-2.0s">P</text>
-    <text class="rain-head" x="44.0" y="118.0" style="animation-duration:2.1s;animation-delay:-0.0s">キ</text>
-    <text class="rain-char" x="44.0" y="140.0" style="animation-duration:2.4s;animation-delay:-1.1s">ネ</text>
-    <text class="rain-char" x="66.0" y="8.0" style="animation-duration:2.6s;animation-delay:-2.6s">セ</text>
-    <text class="rain-char" x="66.0" y="30.0" style="animation-duration:2.9s;animation-delay:-0.6s">5</text>
-    <text class="rain-char" x="66.0" y="52.0" style="animation-duration:1.9s;animation-delay:-1.7s">M</text>
-    <text class="rain-char" x="66.0" y="74.0" style="animation-duration:2.2s;animation-delay:-2.8s">エ</text>
-    <text class="rain-head" x="66.0" y="96.0" style="animation-duration:2.5s;animation-delay:-0.8s">ナ</text>
-    <text class="rain-char" x="66.0" y="118.0" style="animation-duration:2.8s;animation-delay:-1.9s">C</text>
-    <text class="rain-char" x="66.0" y="140.0" style="animation-duration:1.8s;animation-delay:-3.0s">T</text>
-    <text class="rain-char" x="88.0" y="8.0" style="animation-duration:2.0s;animation-delay:-1.4s">J</text>
-    <text class="rain-char" x="88.0" y="30.0" style="animation-duration:2.3s;animation-delay:-2.5s">ア</text>
-    <text class="rain-char" x="88.0" y="52.0" style="animation-duration:2.6s;animation-delay:-0.5s">ツ</text>
-    <text class="rain-head" x="88.0" y="74.0" style="animation-duration:2.9s;animation-delay:-1.6s">9</text>
-    <text class="rain-char" x="88.0" y="96.0" style="animation-duration:1.9s;animation-delay:-2.7s">Q</text>
-    <text class="rain-char" x="88.0" y="118.0" style="animation-duration:2.2s;animation-delay:-0.7s">ク</text>
-    <text class="rain-char" x="88.0" y="140.0" style="animation-duration:2.5s;animation-delay:-1.8s">ノ</text>
-    <text class="rain-char" x="110.0" y="8.0" style="animation-duration:2.7s;animation-delay:-0.2s">ソ</text>
-    <text class="rain-char" x="110.0" y="30.0" style="animation-duration:3.0s;animation-delay:-1.3s">6</text>
-    <text class="rain-head" x="110.0" y="52.0" style="animation-duration:2.0s;animation-delay:-2.4s">N</text>
-    <text class="rain-char" x="110.0" y="74.0" style="animation-duration:2.3s;animation-delay:-0.4s">オ</text>
-    <text class="rain-char" x="110.0" y="96.0" style="animation-duration:2.6s;animation-delay:-1.5s">ニ</text>
-    <text class="rain-char" x="110.0" y="118.0" style="animation-duration:2.9s;animation-delay:-2.6s">D</text>
-    <text class="rain-char" x="110.0" y="140.0" style="animation-duration:1.9s;animation-delay:-0.6s">U</text>
-    <text class="rain-char" x="132.0" y="8.0" style="animation-duration:2.1s;animation-delay:-2.1s">K</text>
-    <text class="rain-head" x="132.0" y="30.0" style="animation-duration:2.4s;animation-delay:-0.1s">イ</text>
-    <text class="rain-char" x="132.0" y="52.0" style="animation-duration:2.7s;animation-delay:-1.2s">テ</text>
-    <text class="rain-char" x="132.0" y="74.0" style="animation-duration:3.0s;animation-delay:-2.3s">A</text>
-    <text class="rain-char" x="132.0" y="96.0" style="animation-duration:2.0s;animation-delay:-0.3s">R</text>
-    <text class="rain-char" x="132.0" y="118.0" style="animation-duration:2.3s;animation-delay:-1.4s">ケ</text>
-    <text class="rain-char" x="132.0" y="140.0" style="animation-duration:2.6s;animation-delay:-2.5s">0</text>
-    <text class="rain-head" x="154.0" y="8.0" style="animation-duration:2.8s;animation-delay:-0.9s">タ</text>
-    <text class="rain-char" x="154.0" y="30.0" style="animation-duration:1.8s;animation-delay:-2.0s">7</text>
-    <text class="rain-char" x="154.0" y="52.0" style="animation-duration:2.1s;animation-delay:-0.0s">O</text>
-    <text class="rain-char" x="154.0" y="74.0" style="animation-duration:2.4s;animation-delay:-1.1s">カ</text>
-    <text class="rain-char" x="154.0" y="96.0" style="animation-duration:2.7s;animation-delay:-2.2s">ヌ</text>
-    <text class="rain-char" x="154.0" y="118.0" style="animation-duration:3.0s;animation-delay:-0.2s">E</text>
-    <text class="rain-char" x="154.0" y="140.0" style="animation-duration:2.0s;animation-delay:-1.3s">V</text>
-    <text class="rain-char" x="176.0" y="8.0" style="animation-duration:2.2s;animation-delay:-2.8s">L</text>
-    <text class="rain-char" x="176.0" y="30.0" style="animation-duration:2.5s;animation-delay:-0.8s">ウ</text>
-    <text class="rain-char" x="176.0" y="52.0" style="animation-duration:2.8s;animation-delay:-1.9s">ト</text>
-    <text class="rain-char" x="176.0" y="74.0" style="animation-duration:1.8s;animation-delay:-3.0s">B</text>
-    <text class="rain-char" x="176.0" y="96.0" style="animation-duration:2.1s;animation-delay:-1.0s">S</text>
-    <text class="rain-char" x="176.0" y="118.0" style="animation-duration:2.4s;animation-delay:-2.1s">コ</text>
-    <text class="rain-head" x="176.0" y="140.0" style="animation-duration:2.7s;animation-delay:-0.1s">1</text>
-    <text class="rain-char" x="198.0" y="8.0" style="animation-duration:2.9s;animation-delay:-1.6s">チ</text>
-    <text class="rain-char" x="198.0" y="30.0" style="animation-duration:1.9s;animation-delay:-2.7s">8</text>
-    <text class="rain-char" x="198.0" y="52.0" style="animation-duration:2.2s;animation-delay:-0.7s">P</text>
-    <text class="rain-char" x="198.0" y="74.0" style="animation-duration:2.5s;animation-delay:-1.8s">キ</text>
-    <text class="rain-char" x="198.0" y="96.0" style="animation-duration:2.8s;animation-delay:-2.9s">ネ</text>
-    <text class="rain-head" x="198.0" y="118.0" style="animation-duration:1.8s;animation-delay:-0.9s">F</text>
-    <text class="rain-char" x="198.0" y="140.0" style="animation-duration:2.1s;animation-delay:-2.0s">W</text>
-    <text class="rain-char" x="220.0" y="8.0" style="animation-duration:2.3s;animation-delay:-0.4s">M</text>
-    <text class="rain-char" x="220.0" y="30.0" style="animation-duration:2.6s;animation-delay:-1.5s">エ</text>
-    <text class="rain-char" x="220.0" y="52.0" style="animation-duration:2.9s;animation-delay:-2.6s">ナ</text>
-    <text class="rain-char" x="220.0" y="74.0" style="animation-duration:1.9s;animation-delay:-0.6s">C</text>
-    <text class="rain-head" x="220.0" y="96.0" style="animation-duration:2.2s;animation-delay:-1.7s">T</text>
-    <text class="rain-char" x="220.0" y="118.0" style="animation-duration:2.5s;animation-delay:-2.8s">サ</text>
-    <text class="rain-char" x="220.0" y="140.0" style="animation-duration:2.8s;animation-delay:-0.8s">2</text>
-    <text class="rain-char" x="242.0" y="8.0" style="animation-duration:3.0s;animation-delay:-2.3s">ツ</text>
-    <text class="rain-char" x="242.0" y="30.0" style="animation-duration:2.0s;animation-delay:-0.3s">9</text>
-    <text class="rain-char" x="242.0" y="52.0" style="animation-duration:2.3s;animation-delay:-1.4s">Q</text>
-    <text class="rain-head" x="242.0" y="74.0" style="animation-duration:2.6s;animation-delay:-2.5s">ク</text>
-    <text class="rain-char" x="242.0" y="96.0" style="animation-duration:2.9s;animation-delay:-0.5s">ノ</text>
-    <text class="rain-char" x="242.0" y="118.0" style="animation-duration:1.9s;animation-delay:-1.6s">G</text>
-    <text class="rain-char" x="242.0" y="140.0" style="animation-duration:2.2s;animation-delay:-2.7s">X</text>
-    <text class="rain-char" x="264.0" y="8.0" style="animation-duration:2.4s;animation-delay:-1.1s">N</text>
-    <text class="rain-char" x="264.0" y="30.0" style="animation-duration:2.7s;animation-delay:-2.2s">オ</text>
-    <text class="rain-head" x="264.0" y="52.0" style="animation-duration:3.0s;animation-delay:-0.2s">ニ</text>
-    <text class="rain-char" x="264.0" y="74.0" style="animation-duration:2.0s;animation-delay:-1.3s">D</text>
-    <text class="rain-char" x="264.0" y="96.0" style="animation-duration:2.3s;animation-delay:-2.4s">U</text>
-    <text class="rain-char" x="264.0" y="118.0" style="animation-duration:2.6s;animation-delay:-0.4s">シ</text>
-    <text class="rain-char" x="264.0" y="140.0" style="animation-duration:2.9s;animation-delay:-1.5s">3</text>
-    <text class="rain-char" x="286.0" y="8.0" style="animation-duration:1.8s;animation-delay:-3.0s">テ</text>
-    <text class="rain-head" x="286.0" y="30.0" style="animation-duration:2.1s;animation-delay:-1.0s">A</text>
-    <text class="rain-char" x="286.0" y="52.0" style="animation-duration:2.4s;animation-delay:-2.1s">R</text>
-    <text class="rain-char" x="286.0" y="74.0" style="animation-duration:2.7s;animation-delay:-0.1s">ケ</text>
-    <text class="rain-char" x="286.0" y="96.0" style="animation-duration:3.0s;animation-delay:-1.2s">0</text>
-    <text class="rain-char" x="286.0" y="118.0" style="animation-duration:2.0s;animation-delay:-2.3s">H</text>
-    <text class="rain-char" x="286.0" y="140.0" style="animation-duration:2.3s;animation-delay:-0.3s">Y</text>
-    <text class="rain-head" x="308.0" y="8.0" style="animation-duration:2.5s;animation-delay:-1.8s">O</text>
-    <text class="rain-char" x="308.0" y="30.0" style="animation-duration:2.8s;animation-delay:-2.9s">カ</text>
-    <text class="rain-char" x="308.0" y="52.0" style="animation-duration:1.8s;animation-delay:-0.9s">ヌ</text>
-    <text class="rain-char" x="308.0" y="74.0" style="animation-duration:2.1s;animation-delay:-2.0s">E</text>
-    <text class="rain-char" x="308.0" y="96.0" style="animation-duration:2.4s;animation-delay:-0.0s">V</text>
-    <text class="rain-char" x="308.0" y="118.0" style="animation-duration:2.7s;animation-delay:-1.1s">ス</text>
-    <text class="rain-char" x="308.0" y="140.0" style="animation-duration:3.0s;animation-delay:-2.2s">4</text>
-    <text class="rain-char" x="330.0" y="8.0" style="animation-duration:1.9s;animation-delay:-0.6s">ト</text>
-    <text class="rain-char" x="330.0" y="30.0" style="animation-duration:2.2s;animation-delay:-1.7s">B</text>
-    <text class="rain-char" x="330.0" y="52.0" style="animation-duration:2.5s;animation-delay:-2.8s">S</text>
-    <text class="rain-char" x="330.0" y="74.0" style="animation-duration:2.8s;animation-delay:-0.8s">コ</text>
-    <text class="rain-char" x="330.0" y="96.0" style="animation-duration:1.8s;animation-delay:-1.9s">1</text>
-    <text class="rain-char" x="330.0" y="118.0" style="animation-duration:2.1s;animation-delay:-3.0s">I</text>
-    <text class="rain-head" x="330.0" y="140.0" style="animation-duration:2.4s;animation-delay:-1.0s">Z</text>
-    <text class="rain-char" x="352.0" y="8.0" style="animation-duration:2.6s;animation-delay:-2.5s">P</text>
-    <text class="rain-char" x="352.0" y="30.0" style="animation-duration:2.9s;animation-delay:-0.5s">キ</text>
-    <text class="rain-char" x="352.0" y="52.0" style="animation-duration:1.9s;animation-delay:-1.6s">ネ</text>
-    <text class="rain-char" x="352.0" y="74.0" style="animation-duration:2.2s;animation-delay:-2.7s">F</text>
-    <text class="rain-char" x="352.0" y="96.0" style="animation-duration:2.5s;animation-delay:-0.7s">W</text>
-    <text class="rain-head" x="352.0" y="118.0" style="animation-duration:2.8s;animation-delay:-1.8s">セ</text>
-    <text class="rain-char" x="352.0" y="140.0" style="animation-duration:1.8s;animation-delay:-2.9s">5</text>
-    <text class="rain-char" x="374.0" y="8.0" style="animation-duration:2.0s;animation-delay:-1.3s">ナ</text>
-    <text class="rain-char" x="374.0" y="30.0" style="animation-duration:2.3s;animation-delay:-2.4s">C</text>
-    <text class="rain-char" x="374.0" y="52.0" style="animation-duration:2.6s;animation-delay:-0.4s">T</text>
-    <text class="rain-char" x="374.0" y="74.0" style="animation-duration:2.9s;animation-delay:-1.5s">サ</text>
-    <text class="rain-head" x="374.0" y="96.0" style="animation-duration:1.9s;animation-delay:-2.6s">2</text>
-    <text class="rain-char" x="374.0" y="118.0" style="animation-duration:2.2s;animation-delay:-0.6s">J</text>
-    <text class="rain-char" x="374.0" y="140.0" style="animation-duration:2.5s;animation-delay:-1.7s">ア</text>
-    <text class="rain-char" x="396.0" y="8.0" style="animation-duration:2.7s;animation-delay:-0.1s">Q</text>
-    <text class="rain-char" x="396.0" y="30.0" style="animation-duration:3.0s;animation-delay:-1.2s">ク</text>
-    <text class="rain-char" x="396.0" y="52.0" style="animation-duration:2.0s;animation-delay:-2.3s">ノ</text>
-    <text class="rain-head" x="396.0" y="74.0" style="animation-duration:2.3s;animation-delay:-0.3s">G</text>
-    <text class="rain-char" x="396.0" y="96.0" style="animation-duration:2.6s;animation-delay:-1.4s">X</text>
-    <text class="rain-char" x="396.0" y="118.0" style="animation-duration:2.9s;animation-delay:-2.5s">ソ</text>
-    <text class="rain-char" x="396.0" y="140.0" style="animation-duration:1.9s;animation-delay:-0.5s">6</text>
-    <text class="rain-char" x="418.0" y="8.0" style="animation-duration:2.1s;animation-delay:-2.0s">ニ</text>
-    <text class="rain-char" x="418.0" y="30.0" style="animation-duration:2.4s;animation-delay:-0.0s">D</text>
-    <text class="rain-head" x="418.0" y="52.0" style="animation-duration:2.7s;animation-delay:-1.1s">U</text>
-    <text class="rain-char" x="418.0" y="74.0" style="animation-duration:3.0s;animation-delay:-2.2s">シ</text>
-    <text class="rain-char" x="418.0" y="96.0" style="animation-duration:2.0s;animation-delay:-0.2s">3</text>
-    <text class="rain-char" x="418.0" y="118.0" style="animation-duration:2.3s;animation-delay:-1.3s">K</text>
-    <text class="rain-char" x="418.0" y="140.0" style="animation-duration:2.6s;animation-delay:-2.4s">イ</text>
-    <text class="rain-char" x="440.0" y="8.0" style="animation-duration:2.8s;animation-delay:-0.8s">R</text>
-    <text class="rain-head" x="440.0" y="30.0" style="animation-duration:1.8s;animation-delay:-1.9s">ケ</text>
-    <text class="rain-char" x="440.0" y="52.0" style="animation-duration:2.1s;animation-delay:-3.0s">0</text>
-    <text class="rain-char" x="440.0" y="74.0" style="animation-duration:2.4s;animation-delay:-1.0s">H</text>
-    <text class="rain-char" x="440.0" y="96.0" style="animation-duration:2.7s;animation-delay:-2.1s">Y</text>
-    <text class="rain-char" x="440.0" y="118.0" style="animation-duration:3.0s;animation-delay:-0.1s">タ</text>
-    <text class="rain-char" x="440.0" y="140.0" style="animation-duration:2.0s;animation-delay:-1.2s">7</text>
-    <text class="rain-head" x="462.0" y="8.0" style="animation-duration:2.2s;animation-delay:-2.7s">ヌ</text>
-    <text class="rain-char" x="462.0" y="30.0" style="animation-duration:2.5s;animation-delay:-0.7s">E</text>
-    <text class="rain-char" x="462.0" y="52.0" style="animation-duration:2.8s;animation-delay:-1.8s">V</text>
-    <text class="rain-char" x="462.0" y="74.0" style="animation-duration:1.8s;animation-delay:-2.9s">ス</text>
-    <text class="rain-char" x="462.0" y="96.0" style="animation-duration:2.1s;animation-delay:-0.9s">4</text>
-    <text class="rain-char" x="462.0" y="118.0" style="animation-duration:2.4s;animation-delay:-2.0s">L</text>
-    <text class="rain-char" x="462.0" y="140.0" style="animation-duration:2.7s;animation-delay:-0.0s">ウ</text>
-    <text class="rain-char" x="484.0" y="8.0" style="animation-duration:2.9s;animation-delay:-1.5s">S</text>
-    <text class="rain-char" x="484.0" y="30.0" style="animation-duration:1.9s;animation-delay:-2.6s">コ</text>
-    <text class="rain-char" x="484.0" y="52.0" style="animation-duration:2.2s;animation-delay:-0.6s">1</text>
-    <text class="rain-char" x="484.0" y="74.0" style="animation-duration:2.5s;animation-delay:-1.7s">I</text>
-    <text class="rain-char" x="484.0" y="96.0" style="animation-duration:2.8s;animation-delay:-2.8s">Z</text>
-    <text class="rain-char" x="484.0" y="118.0" style="animation-duration:1.8s;animation-delay:-0.8s">チ</text>
-    <text class="rain-head" x="484.0" y="140.0" style="animation-duration:2.1s;animation-delay:-1.9s">8</text>
-    <text class="rain-char" x="506.0" y="8.0" style="animation-duration:2.3s;animation-delay:-0.3s">ネ</text>
-    <text class="rain-char" x="506.0" y="30.0" style="animation-duration:2.6s;animation-delay:-1.4s">F</text>
-    <text class="rain-char" x="506.0" y="52.0" style="animation-duration:2.9s;animation-delay:-2.5s">W</text>
-    <text class="rain-char" x="506.0" y="74.0" style="animation-duration:1.9s;animation-delay:-0.5s">セ</text>
-    <text class="rain-char" x="506.0" y="96.0" style="animation-duration:2.2s;animation-delay:-1.6s">5</text>
-    <text class="rain-head" x="506.0" y="118.0" style="animation-duration:2.5s;animation-delay:-2.7s">M</text>
-    <text class="rain-char" x="506.0" y="140.0" style="animation-duration:2.8s;animation-delay:-0.7s">エ</text>
-    <text class="rain-char" x="528.0" y="8.0" style="animation-duration:3.0s;animation-delay:-2.2s">T</text>
-    <text class="rain-char" x="528.0" y="30.0" style="animation-duration:2.0s;animation-delay:-0.2s">サ</text>
-    <text class="rain-char" x="528.0" y="52.0" style="animation-duration:2.3s;animation-delay:-1.3s">2</text>
-    <text class="rain-char" x="528.0" y="74.0" style="animation-duration:2.6s;animation-delay:-2.4s">J</text>
-    <text class="rain-head" x="528.0" y="96.0" style="animation-duration:2.9s;animation-delay:-0.4s">ア</text>
-    <text class="rain-char" x="528.0" y="118.0" style="animation-duration:1.9s;animation-delay:-1.5s">ツ</text>
-    <text class="rain-char" x="528.0" y="140.0" style="animation-duration:2.2s;animation-delay:-2.6s">9</text>
-    <text class="rain-char" x="550.0" y="8.0" style="animation-duration:2.4s;animation-delay:-1.0s">ノ</text>
-    <text class="rain-char" x="550.0" y="30.0" style="animation-duration:2.7s;animation-delay:-2.1s">G</text>
-    <text class="rain-char" x="550.0" y="52.0" style="animation-duration:3.0s;animation-delay:-0.1s">X</text>
-    <text class="rain-head" x="550.0" y="74.0" style="animation-duration:2.0s;animation-delay:-1.2s">ソ</text>
-    <text class="rain-char" x="550.0" y="96.0" style="animation-duration:2.3s;animation-delay:-2.3s">6</text>
-    <text class="rain-char" x="550.0" y="118.0" style="animation-duration:2.6s;animation-delay:-0.3s">N</text>
-    <text class="rain-char" x="550.0" y="140.0" style="animation-duration:2.9s;animation-delay:-1.4s">オ</text>
-    <text class="rain-char" x="572.0" y="8.0" style="animation-duration:1.8s;animation-delay:-2.9s">U</text>
-    <text class="rain-char" x="572.0" y="30.0" style="animation-duration:2.1s;animation-delay:-0.9s">シ</text>
-    <text class="rain-head" x="572.0" y="52.0" style="animation-duration:2.4s;animation-delay:-2.0s">3</text>
-    <text class="rain-char" x="572.0" y="74.0" style="animation-duration:2.7s;animation-delay:-0.0s">K</text>
-    <text class="rain-char" x="572.0" y="96.0" style="animation-duration:3.0s;animation-delay:-1.1s">イ</text>
-    <text class="rain-char" x="572.0" y="118.0" style="animation-duration:2.0s;animation-delay:-2.2s">テ</text>
-    <text class="rain-char" x="572.0" y="140.0" style="animation-duration:2.3s;animation-delay:-0.2s">A</text>
-    <text class="rain-char" x="594.0" y="8.0" style="animation-duration:2.5s;animation-delay:-1.7s">0</text>
-    <text class="rain-head" x="594.0" y="30.0" style="animation-duration:2.8s;animation-delay:-2.8s">H</text>
-    <text class="rain-char" x="594.0" y="52.0" style="animation-duration:1.8s;animation-delay:-0.8s">Y</text>
-    <text class="rain-char" x="594.0" y="74.0" style="animation-duration:2.1s;animation-delay:-1.9s">タ</text>
-    <text class="rain-char" x="594.0" y="96.0" style="animation-duration:2.4s;animation-delay:-3.0s">7</text>
-    <text class="rain-char" x="594.0" y="118.0" style="animation-duration:2.7s;animation-delay:-1.0s">O</text>
-    <text class="rain-char" x="594.0" y="140.0" style="animation-duration:3.0s;animation-delay:-2.1s">カ</text>
-    <text class="rain-head" x="616.0" y="8.0" style="animation-duration:1.9s;animation-delay:-0.5s">V</text>
-    <text class="rain-char" x="616.0" y="30.0" style="animation-duration:2.2s;animation-delay:-1.6s">ス</text>
-    <text class="rain-char" x="616.0" y="52.0" style="animation-duration:2.5s;animation-delay:-2.7s">4</text>
-    <text class="rain-char" x="616.0" y="74.0" style="animation-duration:2.8s;animation-delay:-0.7s">L</text>
-    <text class="rain-char" x="616.0" y="96.0" style="animation-duration:1.8s;animation-delay:-1.8s">ウ</text>
-    <text class="rain-char" x="616.0" y="118.0" style="animation-duration:2.1s;animation-delay:-2.9s">ト</text>
-    <text class="rain-char" x="616.0" y="140.0" style="animation-duration:2.4s;animation-delay:-0.9s">B</text>
-    <text class="rain-char" x="638.0" y="8.0" style="animation-duration:2.6s;animation-delay:-2.4s">1</text>
-    <text class="rain-char" x="638.0" y="30.0" style="animation-duration:2.9s;animation-delay:-0.4s">I</text>
-    <text class="rain-char" x="638.0" y="52.0" style="animation-duration:1.9s;animation-delay:-1.5s">Z</text>
-    <text class="rain-char" x="638.0" y="74.0" style="animation-duration:2.2s;animation-delay:-2.6s">チ</text>
-    <text class="rain-char" x="638.0" y="96.0" style="animation-duration:2.5s;animation-delay:-0.6s">8</text>
-    <text class="rain-char" x="638.0" y="118.0" style="animation-duration:2.8s;animation-delay:-1.7s">P</text>
-    <text class="rain-head" x="638.0" y="140.0" style="animation-duration:1.8s;animation-delay:-2.8s">キ</text>
-    <text class="rain-char" x="660.0" y="8.0" style="animation-duration:2.0s;animation-delay:-1.2s">W</text>
-    <text class="rain-char" x="660.0" y="30.0" style="animation-duration:2.3s;animation-delay:-2.3s">セ</text>
-    <text class="rain-char" x="660.0" y="52.0" style="animation-duration:2.6s;animation-delay:-0.3s">5</text>
-    <text class="rain-char" x="660.0" y="74.0" style="animation-duration:2.9s;animation-delay:-1.4s">M</text>
-    <text class="rain-char" x="660.0" y="96.0" style="animation-duration:1.9s;animation-delay:-2.5s">エ</text>
-    <text class="rain-head" x="660.0" y="118.0" style="animation-duration:2.2s;animation-delay:-0.5s">ナ</text>
-    <text class="rain-char" x="660.0" y="140.0" style="animation-duration:2.5s;animation-delay:-1.6s">C</text>
-    <text class="rain-char" x="682.0" y="8.0" style="animation-duration:2.7s;animation-delay:-0.0s">2</text>
-    <text class="rain-char" x="682.0" y="30.0" style="animation-duration:3.0s;animation-delay:-1.1s">J</text>
-    <text class="rain-char" x="682.0" y="52.0" style="animation-duration:2.0s;animation-delay:-2.2s">ア</text>
-    <text class="rain-char" x="682.0" y="74.0" style="animation-duration:2.3s;animation-delay:-0.2s">ツ</text>
-    <text class="rain-head" x="682.0" y="96.0" style="animation-duration:2.6s;animation-delay:-1.3s">9</text>
-    <text class="rain-char" x="682.0" y="118.0" style="animation-duration:2.9s;animation-delay:-2.4s">Q</text>
-    <text class="rain-char" x="682.0" y="140.0" style="animation-duration:1.9s;animation-delay:-0.4s">ク</text>
-    <text class="rain-char" x="704.0" y="8.0" style="animation-duration:2.1s;animation-delay:-1.9s">X</text>
-    <text class="rain-char" x="704.0" y="30.0" style="animation-duration:2.4s;animation-delay:-3.0s">ソ</text>
-    <text class="rain-char" x="704.0" y="52.0" style="animation-duration:2.7s;animation-delay:-1.0s">6</text>
-    <text class="rain-head" x="704.0" y="74.0" style="animation-duration:3.0s;animation-delay:-2.1s">N</text>
-    <text class="rain-char" x="704.0" y="96.0" style="animation-duration:2.0s;animation-delay:-0.1s">オ</text>
-    <text class="rain-char" x="704.0" y="118.0" style="animation-duration:2.3s;animation-delay:-1.2s">ニ</text>
-    <text class="rain-char" x="704.0" y="140.0" style="animation-duration:2.6s;animation-delay:-2.3s">D</text>
-    <text class="rain-char" x="726.0" y="8.0" style="animation-duration:2.8s;animation-delay:-0.7s">3</text>
-    <text class="rain-char" x="726.0" y="30.0" style="animation-duration:1.8s;animation-delay:-1.8s">K</text>
-    <text class="rain-head" x="726.0" y="52.0" style="animation-duration:2.1s;animation-delay:-2.9s">イ</text>
-    <text class="rain-char" x="726.0" y="74.0" style="animation-duration:2.4s;animation-delay:-0.9s">テ</text>
-    <text class="rain-char" x="726.0" y="96.0" style="animation-duration:2.7s;animation-delay:-2.0s">A</text>
-    <text class="rain-char" x="726.0" y="118.0" style="animation-duration:3.0s;animation-delay:-0.0s">R</text>
-    <text class="rain-char" x="726.0" y="140.0" style="animation-duration:2.0s;animation-delay:-1.1s">ケ</text>
-    <text class="rain-char" x="748.0" y="8.0" style="animation-duration:2.2s;animation-delay:-2.6s">Y</text>
-    <text class="rain-head" x="748.0" y="30.0" style="animation-duration:2.5s;animation-delay:-0.6s">タ</text>
-    <text class="rain-char" x="748.0" y="52.0" style="animation-duration:2.8s;animation-delay:-1.7s">7</text>
-    <text class="rain-char" x="748.0" y="74.0" style="animation-duration:1.8s;animation-delay:-2.8s">O</text>
-    <text class="rain-char" x="748.0" y="96.0" style="animation-duration:2.1s;animation-delay:-0.8s">カ</text>
-    <text class="rain-char" x="748.0" y="118.0" style="animation-duration:2.4s;animation-delay:-1.9s">ヌ</text>
-    <text class="rain-char" x="748.0" y="140.0" style="animation-duration:2.7s;animation-delay:-3.0s">E</text>
-    <text class="rain-head" x="770.0" y="8.0" style="animation-duration:2.9s;animation-delay:-1.4s">4</text>
-    <text class="rain-char" x="770.0" y="30.0" style="animation-duration:1.9s;animation-delay:-2.5s">L</text>
-    <text class="rain-char" x="770.0" y="52.0" style="animation-duration:2.2s;animation-delay:-0.5s">ウ</text>
-    <text class="rain-char" x="770.0" y="74.0" style="animation-duration:2.5s;animation-delay:-1.6s">ト</text>
-    <text class="rain-char" x="770.0" y="96.0" style="animation-duration:2.8s;animation-delay:-2.7s">B</text>
-    <text class="rain-char" x="770.0" y="118.0" style="animation-duration:1.8s;animation-delay:-0.7s">S</text>
-    <text class="rain-char" x="770.0" y="140.0" style="animation-duration:2.1s;animation-delay:-1.8s">コ</text>
-    <text class="rain-char" x="792.0" y="8.0" style="animation-duration:2.3s;animation-delay:-0.2s">Z</text>
-    <text class="rain-char" x="792.0" y="30.0" style="animation-duration:2.6s;animation-delay:-1.3s">チ</text>
-    <text class="rain-char" x="792.0" y="52.0" style="animation-duration:2.9s;animation-delay:-2.4s">8</text>
-    <text class="rain-char" x="792.0" y="74.0" style="animation-duration:1.9s;animation-delay:-0.4s">P</text>
-    <text class="rain-char" x="792.0" y="96.0" style="animation-duration:2.2s;animation-delay:-1.5s">キ</text>
-    <text class="rain-char" x="792.0" y="118.0" style="animation-duration:2.5s;animation-delay:-2.6s">ネ</text>
-    <text class="rain-head" x="792.0" y="140.0" style="animation-duration:2.8s;animation-delay:-0.6s">F</text>
-    <text class="rain-char" x="814.0" y="8.0" style="animation-duration:3.0s;animation-delay:-2.1s">5</text>
-    <text class="rain-char" x="814.0" y="30.0" style="animation-duration:2.0s;animation-delay:-0.1s">M</text>
-    <text class="rain-char" x="814.0" y="52.0" style="animation-duration:2.3s;animation-delay:-1.2s">エ</text>
-    <text class="rain-char" x="814.0" y="74.0" style="animation-duration:2.6s;animation-delay:-2.3s">ナ</text>
-    <text class="rain-char" x="814.0" y="96.0" style="animation-duration:2.9s;animation-delay:-0.3s">C</text>
-    <text class="rain-head" x="814.0" y="118.0" style="animation-duration:1.9s;animation-delay:-1.4s">T</text>
-    <text class="rain-char" x="814.0" y="140.0" style="animation-duration:2.2s;animation-delay:-2.5s">サ</text>
-    <text class="rain-char" x="836.0" y="8.0" style="animation-duration:2.4s;animation-delay:-0.9s">ア</text>
-    <text class="rain-char" x="836.0" y="30.0" style="animation-duration:2.7s;animation-delay:-2.0s">ツ</text>
-    <text class="rain-char" x="836.0" y="52.0" style="animation-duration:3.0s;animation-delay:-0.0s">9</text>
-    <text class="rain-char" x="836.0" y="74.0" style="animation-duration:2.0s;animation-delay:-1.1s">Q</text>
-    <text class="rain-head" x="836.0" y="96.0" style="animation-duration:2.3s;animation-delay:-2.2s">ク</text>
-    <text class="rain-char" x="836.0" y="118.0" style="animation-duration:2.6s;animation-delay:-0.2s">ノ</text>
-    <text class="rain-char" x="836.0" y="140.0" style="animation-duration:2.9s;animation-delay:-1.3s">G</text>
-    <text class="rain-char" x="858.0" y="8.0" style="animation-duration:1.8s;animation-delay:-2.8s">6</text>
-    <text class="rain-char" x="858.0" y="30.0" style="animation-duration:2.1s;animation-delay:-0.8s">N</text>
-    <text class="rain-char" x="858.0" y="52.0" style="animation-duration:2.4s;animation-delay:-1.9s">オ</text>
-    <text class="rain-head" x="858.0" y="74.0" style="animation-duration:2.7s;animation-delay:-3.0s">ニ</text>
-    <text class="rain-char" x="858.0" y="96.0" style="animation-duration:3.0s;animation-delay:-1.0s">D</text>
-    <text class="rain-char" x="858.0" y="118.0" style="animation-duration:2.0s;animation-delay:-2.1s">U</text>
-    <text class="rain-char" x="858.0" y="140.0" style="animation-duration:2.3s;animation-delay:-0.1s">シ</text>
-    <text class="rain-char" x="880.0" y="8.0" style="animation-duration:2.5s;animation-delay:-1.6s">イ</text>
-    <text class="rain-char" x="880.0" y="30.0" style="animation-duration:2.8s;animation-delay:-2.7s">テ</text>
-    <text class="rain-head" x="880.0" y="52.0" style="animation-duration:1.8s;animation-delay:-0.7s">A</text>
-    <text class="rain-char" x="880.0" y="74.0" style="animation-duration:2.1s;animation-delay:-1.8s">R</text>
-    <text class="rain-char" x="880.0" y="96.0" style="animation-duration:2.4s;animation-delay:-2.9s">ケ</text>
-    <text class="rain-char" x="880.0" y="118.0" style="animation-duration:2.7s;animation-delay:-0.9s">0</text>
-    <text class="rain-char" x="880.0" y="140.0" style="animation-duration:3.0s;animation-delay:-2.0s">H</text>
+  <g class="matrix-code-rain" aria-hidden="true" pointer-events="none"><text class="rain-char" x="34.0" y="34.0" style="animation-duration:2.8s;animation-delay:-0.00s">H</text>
+    <text class="rain-char" x="34.0" y="49.0" style="animation-duration:2.8s;animation-delay:-0.47s">Y</text>
+    <text class="rain-char" x="34.0" y="64.0" style="animation-duration:2.8s;animation-delay:-0.93s">タ</text>
+    <text class="rain-char" x="34.0" y="79.0" style="animation-duration:2.8s;animation-delay:-1.40s">7</text>
+    <text class="rain-char" x="34.0" y="94.0" style="animation-duration:2.8s;animation-delay:-1.87s">O</text>
+    <text class="rain-char" x="34.0" y="109.0" style="animation-duration:2.8s;animation-delay:-2.33s">カ</text>
+    <text class="rain-head" x="72.0" y="34.0" style="animation-duration:3.5s;animation-delay:-0.17s">ス</text>
+    <text class="rain-char" x="72.0" y="49.0" style="animation-duration:3.5s;animation-delay:-0.75s">4</text>
+    <text class="rain-char" x="72.0" y="64.0" style="animation-duration:3.5s;animation-delay:-1.34s">L</text>
+    <text class="rain-char" x="72.0" y="79.0" style="animation-duration:3.5s;animation-delay:-1.92s">ウ</text>
+    <text class="rain-char" x="72.0" y="94.0" style="animation-duration:3.5s;animation-delay:-2.50s">ト</text>
+    <text class="rain-char" x="72.0" y="109.0" style="animation-duration:3.5s;animation-delay:-3.09s">B</text>
+    <text class="rain-char" x="110.0" y="34.0" style="animation-duration:3.2s;animation-delay:-0.34s">I</text>
+    <text class="rain-char" x="110.0" y="49.0" style="animation-duration:3.2s;animation-delay:-0.87s">Z</text>
+    <text class="rain-char" x="110.0" y="64.0" style="animation-duration:3.2s;animation-delay:-1.41s">チ</text>
+    <text class="rain-char" x="110.0" y="79.0" style="animation-duration:3.2s;animation-delay:-1.94s">8</text>
+    <text class="rain-char" x="110.0" y="94.0" style="animation-duration:3.2s;animation-delay:-2.47s">P</text>
+    <text class="rain-char" x="110.0" y="109.0" style="animation-duration:3.2s;animation-delay:-3.01s">キ</text>
+    <text class="rain-char" x="148.0" y="34.0" style="animation-duration:2.9s;animation-delay:-0.51s">セ</text>
+    <text class="rain-char" x="148.0" y="49.0" style="animation-duration:2.9s;animation-delay:-0.99s">5</text>
+    <text class="rain-char" x="148.0" y="64.0" style="animation-duration:2.9s;animation-delay:-1.48s">M</text>
+    <text class="rain-char" x="148.0" y="79.0" style="animation-duration:2.9s;animation-delay:-1.96s">エ</text>
+    <text class="rain-char" x="148.0" y="94.0" style="animation-duration:2.9s;animation-delay:-2.44s">ナ</text>
+    <text class="rain-char" x="148.0" y="109.0" style="animation-duration:2.9s;animation-delay:-0.03s">C</text>
+    <text class="rain-char" x="186.0" y="34.0" style="animation-duration:3.6s;animation-delay:-0.68s">J</text>
+    <text class="rain-char" x="186.0" y="49.0" style="animation-duration:3.6s;animation-delay:-1.28s">ア</text>
+    <text class="rain-char" x="186.0" y="64.0" style="animation-duration:3.6s;animation-delay:-1.88s">ツ</text>
+    <text class="rain-char" x="186.0" y="79.0" style="animation-duration:3.6s;animation-delay:-2.48s">9</text>
+    <text class="rain-char" x="186.0" y="94.0" style="animation-duration:3.6s;animation-delay:-3.08s">Q</text>
+    <text class="rain-char" x="186.0" y="109.0" style="animation-duration:3.6s;animation-delay:-0.08s">ク</text>
+    <text class="rain-head" x="224.0" y="34.0" style="animation-duration:3.3s;animation-delay:-0.85s">ソ</text>
+    <text class="rain-char" x="224.0" y="49.0" style="animation-duration:3.3s;animation-delay:-1.40s">6</text>
+    <text class="rain-char" x="224.0" y="64.0" style="animation-duration:3.3s;animation-delay:-1.95s">N</text>
+    <text class="rain-char" x="224.0" y="79.0" style="animation-duration:3.3s;animation-delay:-2.50s">オ</text>
+    <text class="rain-char" x="224.0" y="94.0" style="animation-duration:3.3s;animation-delay:-3.05s">ニ</text>
+    <text class="rain-char" x="224.0" y="109.0" style="animation-duration:3.3s;animation-delay:-0.30s">D</text>
+    <text class="rain-char" x="262.0" y="34.0" style="animation-duration:3.0s;animation-delay:-1.02s">K</text>
+    <text class="rain-char" x="262.0" y="49.0" style="animation-duration:3.0s;animation-delay:-1.52s">イ</text>
+    <text class="rain-char" x="262.0" y="64.0" style="animation-duration:3.0s;animation-delay:-2.02s">テ</text>
+    <text class="rain-char" x="262.0" y="79.0" style="animation-duration:3.0s;animation-delay:-2.52s">A</text>
+    <text class="rain-char" x="262.0" y="94.0" style="animation-duration:3.0s;animation-delay:-0.02s">R</text>
+    <text class="rain-char" x="262.0" y="109.0" style="animation-duration:3.0s;animation-delay:-0.52s">ケ</text>
+    <text class="rain-char" x="300.0" y="34.0" style="animation-duration:3.7s;animation-delay:-1.19s">タ</text>
+    <text class="rain-char" x="300.0" y="49.0" style="animation-duration:3.7s;animation-delay:-1.81s">7</text>
+    <text class="rain-char" x="300.0" y="64.0" style="animation-duration:3.7s;animation-delay:-2.42s">O</text>
+    <text class="rain-char" x="300.0" y="79.0" style="animation-duration:3.7s;animation-delay:-3.04s">カ</text>
+    <text class="rain-char" x="300.0" y="94.0" style="animation-duration:3.7s;animation-delay:-3.66s">ヌ</text>
+    <text class="rain-char" x="300.0" y="109.0" style="animation-duration:3.7s;animation-delay:-0.57s">E</text>
+    <text class="rain-char" x="338.0" y="34.0" style="animation-duration:3.4s;animation-delay:-1.36s">L</text>
+    <text class="rain-char" x="338.0" y="49.0" style="animation-duration:3.4s;animation-delay:-1.93s">ウ</text>
+    <text class="rain-char" x="338.0" y="64.0" style="animation-duration:3.4s;animation-delay:-2.49s">ト</text>
+    <text class="rain-char" x="338.0" y="79.0" style="animation-duration:3.4s;animation-delay:-3.06s">B</text>
+    <text class="rain-char" x="338.0" y="94.0" style="animation-duration:3.4s;animation-delay:-0.23s">S</text>
+    <text class="rain-char" x="338.0" y="109.0" style="animation-duration:3.4s;animation-delay:-0.79s">コ</text>
+    <text class="rain-head" x="376.0" y="34.0" style="animation-duration:3.1s;animation-delay:-1.53s">チ</text>
+    <text class="rain-char" x="376.0" y="49.0" style="animation-duration:3.1s;animation-delay:-2.05s">8</text>
+    <text class="rain-char" x="376.0" y="64.0" style="animation-duration:3.1s;animation-delay:-2.56s">P</text>
+    <text class="rain-char" x="376.0" y="79.0" style="animation-duration:3.1s;animation-delay:-3.08s">キ</text>
+    <text class="rain-char" x="376.0" y="94.0" style="animation-duration:3.1s;animation-delay:-0.50s">ネ</text>
+    <text class="rain-char" x="376.0" y="109.0" style="animation-duration:3.1s;animation-delay:-1.01s">F</text>
+    <text class="rain-char" x="414.0" y="34.0" style="animation-duration:2.8s;animation-delay:-1.70s">M</text>
+    <text class="rain-char" x="414.0" y="49.0" style="animation-duration:2.8s;animation-delay:-2.17s">エ</text>
+    <text class="rain-char" x="414.0" y="64.0" style="animation-duration:2.8s;animation-delay:-2.63s">ナ</text>
+    <text class="rain-char" x="414.0" y="79.0" style="animation-duration:2.8s;animation-delay:-0.30s">C</text>
+    <text class="rain-char" x="414.0" y="94.0" style="animation-duration:2.8s;animation-delay:-0.77s">T</text>
+    <text class="rain-char" x="414.0" y="109.0" style="animation-duration:2.8s;animation-delay:-1.23s">サ</text>
+    <text class="rain-char" x="452.0" y="34.0" style="animation-duration:3.5s;animation-delay:-1.87s">ツ</text>
+    <text class="rain-char" x="452.0" y="49.0" style="animation-duration:3.5s;animation-delay:-2.45s">9</text>
+    <text class="rain-char" x="452.0" y="64.0" style="animation-duration:3.5s;animation-delay:-3.04s">Q</text>
+    <text class="rain-char" x="452.0" y="79.0" style="animation-duration:3.5s;animation-delay:-0.12s">ク</text>
+    <text class="rain-char" x="452.0" y="94.0" style="animation-duration:3.5s;animation-delay:-0.70s">ノ</text>
+    <text class="rain-char" x="452.0" y="109.0" style="animation-duration:3.5s;animation-delay:-1.29s">G</text>
+    <text class="rain-char" x="490.0" y="34.0" style="animation-duration:3.2s;animation-delay:-2.04s">N</text>
+    <text class="rain-char" x="490.0" y="49.0" style="animation-duration:3.2s;animation-delay:-2.57s">オ</text>
+    <text class="rain-char" x="490.0" y="64.0" style="animation-duration:3.2s;animation-delay:-3.11s">ニ</text>
+    <text class="rain-char" x="490.0" y="79.0" style="animation-duration:3.2s;animation-delay:-0.44s">D</text>
+    <text class="rain-char" x="490.0" y="94.0" style="animation-duration:3.2s;animation-delay:-0.97s">U</text>
+    <text class="rain-char" x="490.0" y="109.0" style="animation-duration:3.2s;animation-delay:-1.51s">シ</text>
+    <text class="rain-head" x="528.0" y="34.0" style="animation-duration:2.9s;animation-delay:-2.21s">テ</text>
+    <text class="rain-char" x="528.0" y="49.0" style="animation-duration:2.9s;animation-delay:-2.69s">A</text>
+    <text class="rain-char" x="528.0" y="64.0" style="animation-duration:2.9s;animation-delay:-0.28s">R</text>
+    <text class="rain-char" x="528.0" y="79.0" style="animation-duration:2.9s;animation-delay:-0.76s">ケ</text>
+    <text class="rain-char" x="528.0" y="94.0" style="animation-duration:2.9s;animation-delay:-1.24s">0</text>
+    <text class="rain-char" x="528.0" y="109.0" style="animation-duration:2.9s;animation-delay:-1.73s">H</text>
+    <text class="rain-char" x="566.0" y="34.0" style="animation-duration:3.6s;animation-delay:-2.38s">O</text>
+    <text class="rain-char" x="566.0" y="49.0" style="animation-duration:3.6s;animation-delay:-2.98s">カ</text>
+    <text class="rain-char" x="566.0" y="64.0" style="animation-duration:3.6s;animation-delay:-3.58s">ヌ</text>
+    <text class="rain-char" x="566.0" y="79.0" style="animation-duration:3.6s;animation-delay:-0.58s">E</text>
+    <text class="rain-char" x="566.0" y="94.0" style="animation-duration:3.6s;animation-delay:-1.18s">V</text>
+    <text class="rain-char" x="566.0" y="109.0" style="animation-duration:3.6s;animation-delay:-1.78s">ス</text>
+    <text class="rain-char" x="604.0" y="34.0" style="animation-duration:3.3s;animation-delay:-2.55s">ト</text>
+    <text class="rain-char" x="604.0" y="49.0" style="animation-duration:3.3s;animation-delay:-3.10s">B</text>
+    <text class="rain-char" x="604.0" y="64.0" style="animation-duration:3.3s;animation-delay:-0.35s">S</text>
+    <text class="rain-char" x="604.0" y="79.0" style="animation-duration:3.3s;animation-delay:-0.90s">コ</text>
+    <text class="rain-char" x="604.0" y="94.0" style="animation-duration:3.3s;animation-delay:-1.45s">1</text>
+    <text class="rain-char" x="604.0" y="109.0" style="animation-duration:3.3s;animation-delay:-2.00s">I</text>
+    <text class="rain-char" x="642.0" y="34.0" style="animation-duration:3.0s;animation-delay:-2.72s">P</text>
+    <text class="rain-char" x="642.0" y="49.0" style="animation-duration:3.0s;animation-delay:-0.22s">キ</text>
+    <text class="rain-char" x="642.0" y="64.0" style="animation-duration:3.0s;animation-delay:-0.72s">ネ</text>
+    <text class="rain-char" x="642.0" y="79.0" style="animation-duration:3.0s;animation-delay:-1.22s">F</text>
+    <text class="rain-char" x="642.0" y="94.0" style="animation-duration:3.0s;animation-delay:-1.72s">W</text>
+    <text class="rain-char" x="642.0" y="109.0" style="animation-duration:3.0s;animation-delay:-2.22s">セ</text>
+    <text class="rain-head" x="680.0" y="34.0" style="animation-duration:3.7s;animation-delay:-2.89s">ナ</text>
+    <text class="rain-char" x="680.0" y="49.0" style="animation-duration:3.7s;animation-delay:-3.51s">C</text>
+    <text class="rain-char" x="680.0" y="64.0" style="animation-duration:3.7s;animation-delay:-0.42s">T</text>
+    <text class="rain-char" x="680.0" y="79.0" style="animation-duration:3.7s;animation-delay:-1.04s">サ</text>
+    <text class="rain-char" x="680.0" y="94.0" style="animation-duration:3.7s;animation-delay:-1.66s">2</text>
+    <text class="rain-char" x="680.0" y="109.0" style="animation-duration:3.7s;animation-delay:-2.27s">J</text>
+    <text class="rain-char" x="718.0" y="34.0" style="animation-duration:3.4s;animation-delay:-3.06s">Q</text>
+    <text class="rain-char" x="718.0" y="49.0" style="animation-duration:3.4s;animation-delay:-0.23s">ク</text>
+    <text class="rain-char" x="718.0" y="64.0" style="animation-duration:3.4s;animation-delay:-0.79s">ノ</text>
+    <text class="rain-char" x="718.0" y="79.0" style="animation-duration:3.4s;animation-delay:-1.36s">G</text>
+    <text class="rain-char" x="718.0" y="94.0" style="animation-duration:3.4s;animation-delay:-1.93s">X</text>
+    <text class="rain-char" x="718.0" y="109.0" style="animation-duration:3.4s;animation-delay:-2.49s">ソ</text>
+    <text class="rain-char" x="756.0" y="34.0" style="animation-duration:3.1s;animation-delay:-0.13s">ニ</text>
+    <text class="rain-char" x="756.0" y="49.0" style="animation-duration:3.1s;animation-delay:-0.65s">D</text>
+    <text class="rain-char" x="756.0" y="64.0" style="animation-duration:3.1s;animation-delay:-1.16s">U</text>
+    <text class="rain-char" x="756.0" y="79.0" style="animation-duration:3.1s;animation-delay:-1.68s">シ</text>
+    <text class="rain-char" x="756.0" y="94.0" style="animation-duration:3.1s;animation-delay:-2.20s">3</text>
+    <text class="rain-char" x="756.0" y="109.0" style="animation-duration:3.1s;animation-delay:-2.71s">K</text>
+    <text class="rain-char" x="794.0" y="34.0" style="animation-duration:2.8s;animation-delay:-0.60s">R</text>
+    <text class="rain-char" x="794.0" y="49.0" style="animation-duration:2.8s;animation-delay:-1.07s">ケ</text>
+    <text class="rain-char" x="794.0" y="64.0" style="animation-duration:2.8s;animation-delay:-1.53s">0</text>
+    <text class="rain-char" x="794.0" y="79.0" style="animation-duration:2.8s;animation-delay:-2.00s">H</text>
+    <text class="rain-char" x="794.0" y="94.0" style="animation-duration:2.8s;animation-delay:-2.47s">Y</text>
+    <text class="rain-char" x="794.0" y="109.0" style="animation-duration:2.8s;animation-delay:-0.13s">タ</text>
+    <text class="rain-head" x="832.0" y="34.0" style="animation-duration:3.5s;animation-delay:-0.07s">ヌ</text>
+    <text class="rain-char" x="832.0" y="49.0" style="animation-duration:3.5s;animation-delay:-0.65s">E</text>
+    <text class="rain-char" x="832.0" y="64.0" style="animation-duration:3.5s;animation-delay:-1.24s">V</text>
+    <text class="rain-char" x="832.0" y="79.0" style="animation-duration:3.5s;animation-delay:-1.82s">ス</text>
+    <text class="rain-char" x="832.0" y="94.0" style="animation-duration:3.5s;animation-delay:-2.40s">4</text>
+    <text class="rain-char" x="832.0" y="109.0" style="animation-duration:3.5s;animation-delay:-2.99s">L</text>
   </g>
   <g class="legends"><text class="legend-text" x="26" y="12">Dec</text>
     <text class="legend-text" x="90" y="12">Jan</text>
@@ -437,7 +282,7 @@
   <g class="cells">
     <rect class="cell lock-1" x="26" y="22" style="animation-duration: 4.31s; animation-delay: 0.47s;" />
     <rect class="cell lock-1" x="26" y="38" style="animation-duration: 4.31s; animation-delay: 0.75s;" />
-    <rect class="cell lock-2" x="26" y="54" style="animation-duration: 4.31s; animation-delay: 1.02s;" />
+    <rect class="cell lock-1" x="26" y="54" style="animation-duration: 4.31s; animation-delay: 1.02s;" />
     <rect class="cell rain-loop" x="26" y="70" style="animation-duration: 4.31s; animation-delay: 1.30s;" />
     <rect class="cell lock-1" x="26" y="86" style="animation-duration: 4.31s; animation-delay: 1.58s;" />
     <rect class="cell rain-loop" x="26" y="102" style="animation-duration: 4.31s; animation-delay: 1.85s;" />
@@ -476,7 +321,7 @@
     <rect class="cell rain-loop" x="106" y="70" style="animation-duration: 4.67s; animation-delay: 2.34s;" />
     <rect class="cell rain-loop" x="106" y="86" style="animation-duration: 4.67s; animation-delay: 2.64s;" />
     <rect class="cell lock-1" x="106" y="102" style="animation-duration: 4.67s; animation-delay: 2.94s;" />
-    <rect class="cell lock-2" x="106" y="118" style="animation-duration: 4.67s; animation-delay: 3.24s;" />
+    <rect class="cell lock-1" x="106" y="118" style="animation-duration: 4.67s; animation-delay: 3.24s;" />
     <rect class="cell lock-1" x="122" y="22" style="animation-duration: 5.44s; animation-delay: 1.89s;" />
     <rect class="cell lock-1" x="122" y="38" style="animation-duration: 5.44s; animation-delay: 2.24s;" />
     <rect class="cell lock-1" x="122" y="54" style="animation-duration: 5.44s; animation-delay: 2.58s;" />
@@ -754,7 +599,7 @@
     <rect class="cell lock-1" x="746" y="38" style="animation-duration: 5.27s; animation-delay: 4.52s;" />
     <rect class="cell lock-1" x="746" y="54" style="animation-duration: 5.27s; animation-delay: 4.86s;" />
     <rect class="cell rain-loop" x="746" y="70" style="animation-duration: 5.27s; animation-delay: 5.20s;" />
-    <rect class="cell lock-2" x="746" y="86" style="animation-duration: 5.27s; animation-delay: 5.54s;" />
+    <rect class="cell lock-1" x="746" y="86" style="animation-duration: 5.27s; animation-delay: 5.54s;" />
     <rect class="cell lock-4" x="746" y="102" style="animation-duration: 5.27s; animation-delay: 5.88s;" />
     <rect class="cell lock-1" x="746" y="118" style="animation-duration: 5.27s; animation-delay: 6.22s;" />
     <rect class="cell rain-loop" x="762" y="22" style="animation-duration: 5.17s; animation-delay: 0.85s;" />
@@ -762,7 +607,7 @@
     <rect class="cell lock-1" x="762" y="54" style="animation-duration: 5.17s; animation-delay: 1.52s;" />
     <rect class="cell rain-loop" x="762" y="70" style="animation-duration: 5.17s; animation-delay: 1.85s;" />
     <rect class="cell rain-loop" x="762" y="86" style="animation-duration: 5.17s; animation-delay: 2.18s;" />
-    <rect class="cell lock-2" x="762" y="102" style="animation-duration: 5.17s; animation-delay: 2.52s;" />
+    <rect class="cell lock-1" x="762" y="102" style="animation-duration: 5.17s; animation-delay: 2.52s;" />
     <rect class="cell lock-4" x="762" y="118" style="animation-duration: 5.17s; animation-delay: 2.85s;" />
     <rect class="cell lock-1" x="778" y="22" style="animation-duration: 4.70s; animation-delay: 4.75s;" />
     <rect class="cell lock-1" x="778" y="38" style="animation-duration: 4.70s; animation-delay: 5.05s;" />
@@ -795,7 +640,7 @@
     <rect class="cell rain-loop" x="842" y="22" style="animation-duration: 5.71s; animation-delay: 1.79s;" />
     <rect class="cell rain-loop" x="842" y="38" style="animation-duration: 5.71s; animation-delay: 2.16s;" />
     <rect class="cell rain-loop" x="842" y="54" style="animation-duration: 5.71s; animation-delay: 2.53s;" />
-    <rect class="cell lock-3" x="842" y="70" style="animation-duration: 5.71s; animation-delay: 2.89s;" />
+    <rect class="cell lock-2" x="842" y="70" style="animation-duration: 5.71s; animation-delay: 2.89s;" />
     <rect class="cell lock-4" x="842" y="86" style="animation-duration: 5.71s; animation-delay: 3.26s;" />
     <rect class="cell rain-loop" x="842" y="102" style="animation-duration: 5.71s; animation-delay: 3.63s;" />
     <rect class="cell rain-loop" x="842" y="118" style="animation-duration: 5.71s; animation-delay: 3.99s;" />
