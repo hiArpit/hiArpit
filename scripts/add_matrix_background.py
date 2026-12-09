@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add an animated Matrix code-rain backdrop behind generated contribution cells."""
+"""Add a restrained, animated Matrix rain backdrop to contribution SVGs."""
 
 from pathlib import Path
 import re
@@ -10,24 +10,25 @@ dist = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
 glyphs = "アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 style_addition = """
     @keyframes matrixDigitalRain {
-      0% { transform: translateY(-10px); opacity: 0; }
-      18% { opacity: 0.62; }
-      82% { opacity: 0.42; }
-      100% { transform: translateY(12px); opacity: 0; }
+      0% { transform: translateY(-8px); opacity: 0; }
+      22% { opacity: 0.40; }
+      82% { opacity: 0.28; }
+      100% { transform: translateY(9px); opacity: 0; }
     }
     .matrix-code-rain text {
       font-family: monospace;
-      font-size: 11px;
-      fill: #16ff4d;
-      opacity: 0.82;
-      animation: matrixDigitalRain 2.4s linear infinite;
+      font-size: 9px;
+      fill: #00b83d;
+      opacity: 0.36;
+      animation: matrixDigitalRain 3s linear infinite;
     }
     .matrix-code-rain text.rain-head {
-      fill: #c1ffce;
-      opacity: 0.96;
+      fill: #9dffb0;
+      opacity: 0.58;
       font-weight: bold;
     }
-    rect.cell.rain-loop { fill-opacity: 0.30; }\n    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.92; }
+    rect.cell.rain-loop { fill-opacity: 0.46; }
+    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.96; }
 """
 
 files = sorted(dist.glob("matrix-rain*.svg"))
@@ -46,21 +47,25 @@ for path in files:
     min_x, min_y, width, height = map(float, match.groups())
     seed = zlib.crc32(path.name.encode("utf-8"))
     columns = []
-    column_count = int(width // 22) + 1
-    row_count = int(height // 22) + 1
+    x_start = min_x + 42
+    y_start = min_y + 42
+    x_spacing = 38
+    y_spacing = 15
+    column_count = max(1, int((width - 52) // x_spacing))
+    row_count = max(1, int((height - 48) // y_spacing))
 
     for col in range(column_count):
-        x = min_x + 8 + col * 22
+        x = x_start + col * x_spacing
+        duration = 2.8 + ((col * 7) % 10) / 10
         for row in range(row_count):
             index = (seed + col * 31 + row * 17) % len(glyphs)
             glyph = glyphs[index]
-            y = min_y + 16 + row * 22
-            duration = 1.8 + ((col * 7 + row * 3) % 13) / 10
-            delay = -(((col * 19 + row * 11) % 31) / 10)
-            cls = "rain-head" if (col + row) % 7 == 0 else "rain-char"
+            y = y_start + row * y_spacing
+            delay = -((row * duration / row_count + col * 0.17) % duration)
+            cls = "rain-head" if row == 0 and col % 4 == 1 else "rain-char"
             columns.append(
                 f'<text class="{cls}" x="{x:.1f}" y="{y:.1f}" '
-                f'style="animation-duration:{duration:.1f}s;animation-delay:{delay:.1f}s">'
+                f'style="animation-duration:{duration:.1f}s;animation-delay:{delay:.2f}s">'
                 f'{glyph}</text>'
             )
 
@@ -77,4 +82,4 @@ for path in files:
     svg = svg.replace(insertion_point, rain_group + insertion_point, 1)
     path.write_text(svg, encoding="utf-8")
 
-print(f"Added Matrix digital rain behind contribution cells in {len(files)} SVGs.")
+print(f"Added subtle Matrix rain behind contribution cells in {len(files)} SVGs.")
