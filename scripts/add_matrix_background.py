@@ -9,40 +9,43 @@ import zlib
 dist = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
 glyphs = "アイウエオカキクケコサシスセソタチツテトナニヌネノ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 style_addition = """
-    @keyframes matrixDigitalRain {
+    @keyframes matrixDigitalRainEdge {
       0% { transform: translateY(-7px); opacity: 0; }
-      22% { opacity: var(--rain-opacity, 0.22); }
-      82% { opacity: var(--rain-tail, 0.14); }
+      22% { opacity: 0.72; }
+      82% { opacity: 0.44; }
+      100% { transform: translateY(8px); opacity: 0; }
+    }
+    @keyframes matrixDigitalRainSoft {
+      0% { transform: translateY(-7px); opacity: 0; }
+      22% { opacity: 0.34; }
+      82% { opacity: 0.20; }
+      100% { transform: translateY(8px); opacity: 0; }
+    }
+    @keyframes matrixDigitalRainHead {
+      0% { transform: translateY(-7px); opacity: 0; }
+      22% { opacity: 0.96; }
+      82% { opacity: 0.72; }
       100% { transform: translateY(8px); opacity: 0; }
     }
     .matrix-code-rain text {
       font-family: monospace;
       font-size: 9px;
-      animation: matrixDigitalRain 3.2s linear infinite;
     }
     .matrix-code-rain text.rain-edge {
-      --rain-opacity: 0.58;
-      --rain-tail: 0.36;
-      fill: #00d43f;
-    }
-    .matrix-code-rain text.rain-edge.rain-head {
-      --rain-opacity: 0.74;
-      --rain-tail: 0.52;
-      fill: #b9ffc5;
-      font-weight: bold;
+      fill: #00e944;
+      animation: matrixDigitalRainEdge 3.2s linear infinite;
     }
     .matrix-code-rain text.rain-soft {
-      --rain-opacity: 0.20;
-      --rain-tail: 0.12;
-      fill: #00a838;
+      fill: #00c83a;
+      animation: matrixDigitalRainSoft 3.2s linear infinite;
     }
+    .matrix-code-rain text.rain-edge.rain-head,
     .matrix-code-rain text.rain-soft.rain-head {
-      --rain-opacity: 0.30;
-      --rain-tail: 0.18;
-      fill: #85ef9c;
+      fill: #c8ffd2;
       font-weight: bold;
+      animation-name: matrixDigitalRainHead;
     }
-    rect.cell.rain-loop { fill-opacity: 0.42; }
+    rect.cell.rain-loop { fill-opacity: 0.34; }
     rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.96; }
 """
 
@@ -63,7 +66,7 @@ for path in files:
     seed = zlib.crc32(path.name.encode("utf-8"))
     columns = []
 
-    # Strong streams at the sides; only a few quiet streams cross the calendar.
+    # Bright streams frame the sides while a denser, softer rain crosses the calendar.
     left_edge = [min_x + 34 + i * 24 for i in range(6)]
     right_edge = [min_x + width - 34 - i * 24 for i in range(6)]
     center = []
