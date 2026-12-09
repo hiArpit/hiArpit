@@ -33,11 +33,11 @@ style_addition = """
     }
     .matrix-code-rain text.rain-edge {
       fill: #00e944;
-      animation: matrixDigitalRainEdge 3.2s linear infinite;
+      animation: matrixDigitalRainEdge 2.5s linear infinite;
     }
     .matrix-code-rain text.rain-soft {
       fill: #00c83a;
-      animation: matrixDigitalRainSoft 3.2s linear infinite;
+      animation: matrixDigitalRainSoft 2.5s linear infinite;
     }
     .matrix-code-rain text.rain-edge.rain-head,
     .matrix-code-rain text.rain-soft.rain-head {
@@ -82,7 +82,7 @@ for path in files:
     row_count = max(1, int((height - 62) // y_spacing) + 1)
 
     for col, (x, strength) in enumerate(column_positions):
-        duration = 3.0 + ((col * 7) % 9) / 10
+        duration = 2.3 + ((col * 7) % 8) / 10
         for row in range(row_count):
             index = (seed + col * 31 + row * 17) % len(glyphs)
             glyph = glyphs[index]
