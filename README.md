@@ -31,9 +31,9 @@ I’m a computer science student building hands-on projects in AI agents, retrie
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-light.svg?v=rain3">
-  <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain3" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-light.svg?v=rain4">
+  <img src="https://raw.githubusercontent.com/hiArpit/hiArpit/output/matrix-rain-v2-dark.svg?v=rain4" alt="Animated Matrix rain over Arpit Negi's live GitHub contribution calendar" width="100%">
 </picture>
 
 </div>
