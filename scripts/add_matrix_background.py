@@ -17,17 +17,17 @@ style_addition = """
     }
     .matrix-code-rain text {
       font-family: monospace;
-      font-size: 10px;
-      fill: #00d43f;
-      opacity: 0.48;
+      font-size: 11px;
+      fill: #16ff4d;
+      opacity: 0.82;
       animation: matrixDigitalRain 2.4s linear infinite;
     }
     .matrix-code-rain text.rain-head {
       fill: #c1ffce;
-      opacity: 0.8;
+      opacity: 0.96;
       font-weight: bold;
     }
-    rect.cell { fill-opacity: 0.82; }
+    rect.cell.rain-loop { fill-opacity: 0.30; }\n    rect.cell.lock-1, rect.cell.lock-2, rect.cell.lock-3, rect.cell.lock-4 { fill-opacity: 0.92; }
 """
 
 files = sorted(dist.glob("matrix-rain*.svg"))
@@ -46,11 +46,11 @@ for path in files:
     min_x, min_y, width, height = map(float, match.groups())
     seed = zlib.crc32(path.name.encode("utf-8"))
     columns = []
-    column_count = int(width // 28) + 1
+    column_count = int(width // 22) + 1
     row_count = int(height // 22) + 1
 
     for col in range(column_count):
-        x = min_x + 8 + col * 28
+        x = min_x + 8 + col * 22
         for row in range(row_count):
             index = (seed + col * 31 + row * 17) % len(glyphs)
             glyph = glyphs[index]
