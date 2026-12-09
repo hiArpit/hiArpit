@@ -1,0 +1,84 @@
+name: Generate Matrix contribution graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: matrix-contribution-graph
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generate Matrix contribution SVGs
+        uses: N1k0droid/matrix-svg-contrib@a31aa067052813b1ceabc44ead79a58360e2861d
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          user_name: ${{ github.repository_owner }}
+
+      - name: Upload generated SVGs
+        uses: actions/upload-artifact@v4
+        with:
+          name: matrix-rain-svg
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download generated SVGs
+        uses: actions/download-artifact@v4
+        with:
+          name: matrix-rain-svg
+          path: dist
+
+      - name: Publish generated SVGs to output branch
+        run: |
+          mkdir -p "$RUNNER_TEMP/matrix-rain-svg"
+          cp dist/*.svg "$RUNNER_TEMP/matrix-rain-svg/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin output >/dev/null; then
+            git fetch origin output
+            git checkout -B output origin/output
+          else
+            git checkout --orphan output
+            git rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          cp "$RUNNER_TEMP"/matrix-rain-svg/*.svg .
+          git add -- *.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graph unchanged."
+            exit 0
+          fi
+          git commit -m "Update Matrix contribution graph"
+          git push origin output
