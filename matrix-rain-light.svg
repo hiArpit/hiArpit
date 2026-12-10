@@ -653,5 +653,6 @@
     <rect class="cell rain-loop" x="834" y="18" style="animation-duration: 4.94s; animation-delay: 1.36s;" />
     <rect class="cell rain-loop" x="834" y="34" style="animation-duration: 4.94s; animation-delay: 1.68s;" />
     <rect class="cell lock-4" x="834" y="50" style="animation-duration: 4.94s; animation-delay: 2.00s;" />
+    <rect class="cell rain-loop" x="834" y="66" style="animation-duration: 4.94s; animation-delay: 2.32s;" />
   </g>
 </svg>
